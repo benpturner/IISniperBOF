@@ -1,6 +1,6 @@
 # IISniper BOF
 
-BOF (Beacon Object File) implementation of [IISniper](https://github.com/ynsmroztas/IISniper) for PoshC2.
+BOF (Beacon Object File) implementation of [IISniper](https://github.com/ynsmroztas/IISniper).
 
 Exploits CVE-2026-142748 — IIS pre-auth RCE via ASP.NET cookieless session path traversal — to achieve code execution on IIS + ASP.NET Framework 4.x targets without credentials.
 
@@ -17,7 +17,7 @@ Exploits CVE-2026-142748 — IIS pre-auth RCE via ASP.NET cookieless session pat
 
 ```bash
 ./PreMakefile.sh   # compile sc_runner.cs and embed in iisniper.c
-make               # compile BOF and deploy to PoshC2
+make               # compile BOF and deploy to C2
 ```
 
 ## Blue Team Detections
